@@ -1,3 +1,46 @@
+- abstract: "We study second-order methods for convex stochastic optimization, where\
+    \ gradients and Hessians are available only through stochastic estimates with\
+    \ variances $\u03C3_1^2$ and $\u03C3_2^2$, respectively. First, we propose the\
+    \ Stochastic Contracting Cubic Newton method. At each iteration, it minimizes\
+    \ a cubic model with additional quadratic regularization and then contracts the\
+    \ step toward the current point. After $T$ iterations, the method achieves the\
+    \ expected convergence rate $\\mathcal{O}(\u03C3_1/\\sqrt{T}+\u03C3_2/T+1/T^2)$.\
+    \ Building on this construction, we develop an accelerated variant achieving $\\\
+    mathcal{O}(\u03C3_1/\\sqrt{T}+\u03C3_2/T^2+1/T^{7/2})$, matching the known lower\
+    \ bounds of Agafonov et al. (2024) in all three terms."
+  author_roles:
+  - name: Artem Agafonov
+    role: staff
+  - name: Dmitry Kamzolov
+    role: staff
+  authors: "Artem Agafonov<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, Aslan Ashabokov,\
+    \ Dmitry Kamzolov<sup class=\"author-role\" title=\"Postdoctoral researcher, research\
+    \ scientist, or engineer in my group\">\u2021</sup>, Alexander D&#x27;yakonov,\
+    \ Alexander Gasnikov, <strong>Martin Tak\xE1\u010D</strong>"
+  journal: arXiv
+  keywords:
+  - stochastic
+  - cubic
+  - arxiv
+  - bounds
+  - contracting
+  - lower
+  - matching
+  - mathcal
+  - newton
+  - sqrt
+  link: https://arxiv.org/abs/2610.11693
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2610.11693v2
+  tags:
+  - Optimization
+  - Energy Systems
+  - Stochastic Methods
+  title: 'Matching the Lower Bounds: Stochastic Contracting Cubic Newton and Its Optimal
+    Acceleration'
+  type: tpaper
+  year: '2026'
 - abstract: Latent diffusion models serve as powerful priors for solving inverse problems
     in image restoration, such as deblurring, inpainting, and super-resolution. Current
     methods have a trade-off between generality and efficiency. Solvers that are restricted
