@@ -1,3 +1,44 @@
+- abstract: "We study the minimum squared resolvent diagonal among Jacobi matrices\
+    \ with prescribed eigenvalues. For the zeros of $P_n^{(\u03B1,\u03B2)}$, we construct\
+    \ a canonical realization and bound its asymptotic cost against the optimum. Its\
+    \ rescaled inverse converges to the Green operator of a reflection-symmetric singular\
+    \ Schr\xF6dinger operator with Bessel-zero spectrum. A Green-coordinate identity\
+    \ places this construction and all finite realizations in the same density framework.\
+    \ Mass-constrained spectral problems then give computable lower bounds. The bounds\
+    \ meet at $\u03B1=1/2$, with optimal energy $2/15$, and have first-order contact\
+    \ with derivative $-13/75$. We classify the constrained extremal profiles and\
+    \ the three endpoint geometries of the canonical density. Two polynomial families\
+    \ with the same limiting edge spectrum have different limiting optimal energies.\
+    \ For Nesterov momentum $(s-1)/(s+1)$, the optimal leading endpoint Hessian-drift\
+    \ gain among nonnegative-link Jacobi realizations is $\\sqrt{2}$ times the original\
+    \ gain. An explicit isospectral flow strictly improves the standard one-sided\
+    \ realization for $\u03B1>-1/2$, $\u03B1\\ne1/2$."
+  author_roles:
+  - name: Dmitry Pasechnyuk-Vilensky
+    role: student
+  authors: "Dmitry Pasechnyuk-Vilensky<sup class=\"author-role\" title=\"Supervised\
+    \ student or research mentee\">\u2020</sup>, <strong>Martin Tak\xE1\u010D</strong>"
+  journal: arXiv
+  keywords:
+  - jacobi
+  - optimal
+  - among
+  - arxiv
+  - bounds
+  - canonical
+  - density
+  - endpoint
+  - energy
+  - gain
+  link: https://arxiv.org/abs/2611.09050
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2611.09050v1
+  tags:
+  - Energy Systems
+  - Generative Models
+  title: Resolvent-Diagonal Energy of Isospectral Jacobi Matrices
+  type: tpaper
+  year: '2026'
 - abstract: 'Non-uniform allocation can improve post-training pruning of large language
     models, yet quality can still degrade sharply at high sparsity. To control degradation
     as sparsity increases, we introduce LADDER (Layer-Wise Allocation via Damage-Driven
