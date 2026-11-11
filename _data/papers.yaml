@@ -1,3 +1,46 @@
+- abstract: "Momentum methods with the same slow dynamics can have different worst-case\
+    \ rates on smooth strongly convex functions. We identify a half-step phase barrier\
+    \ in the gradient query that governs this difference. For momentum with extrapolation\
+    \ $\u03C4_\u03BA\\to\u03C4$, $\u03B2=1-\u03B8/\\sqrt\u03BA+o(\u03BA^{-1/2})$ and\
+    \ $hL\\to y$, where $\u03BA=L/\u03BC$ and $\u03B8,y>0$, the exact uniform distance\
+    \ factor is $1-c/\\sqrt\u03BA+o(\u03BA^{-1/2})$, with $c=\\min\\{\u03B8/3,c_Q(\u03B8\
+    ,y)\\}$, when $\u03C4>1/2$ and $y(1+2\u03C4)<4$; $c_Q$ is the slowest quadratic\
+    \ decay exponent. Quadratically accelerated families with $\\limsup\u03C4_\u03BA\
+    <1/2$ have divergent trajectories on the full function class. Upper bounds use\
+    \ finite-lag certificates: nonnegative combinations of inequalities for values\
+    \ and gradients at finitely separated query points, together with comparisons\
+    \ to the minimizer. For any prescribed accuracy, spiral mixtures or quadratic\
+    \ trajectories of one finite-dimensional objective give matching lower bounds\
+    \ at all iteration horizons. We resolve the parameter layer near $\u03C4=1/2$\
+    \ and classify all tunings of this family attaining the optimal leading constant\
+    \ 1. The flow also bounds the leading constant of every second-order stationary\
+    \ linear family with the same slow parameters $(\u03B8,y)$ and fixed finite memory."
+  author_roles:
+  - name: Dmitry Pasechnyuk-Vilensky
+    role: student
+  authors: "Dmitry Pasechnyuk-Vilensky<sup class=\"author-role\" title=\"Supervised\
+    \ student or research mentee\">\u2020</sup>, <strong>Martin Tak\xE1\u010D</strong>"
+  journal: arXiv
+  keywords:
+  - bounds
+  - arxiv
+  - constant
+  - exact
+  - family
+  - leading
+  - momentum
+  - quadratic
+  - query
+  - same
+  link: https://arxiv.org/abs/2611.13584
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2611.13584v1
+  tags:
+  - Optimization
+  - Generative Models
+  title: Exact (Non-)Accelerations of Heavy-Ball Discretizations
+  type: tpaper
+  year: '2026'
 - abstract: "We study the minimum squared resolvent diagonal among Jacobi matrices\
     \ with prescribed eigenvalues. For the zeros of $P_n^{(\u03B1,\u03B2)}$, we construct\
     \ a canonical realization and bound its asymptotic cost against the optimum. Its\
