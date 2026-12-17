@@ -1,3 +1,573 @@
+- abstract: 'Multi-Agent Debate (MAD) is a widely used approach to improving the reasoning
+    of large language models (LLMs), but it can fail when agents make correlated errors
+    and converge on the same wrong answer. Under symmetric, linear belief aggregation,
+    the aggregate belief in the correct answer is a martingale: its expectation does
+    not change across rounds, so debate cannot recover from an incorrect initial majority.
+    We refer to this limitation as the Martingale Curse. We propose AceMAD, a protocol
+    that exploits an epistemic asymmetry between two kinds of agents. Anchored Agents
+    follow the base model''s dominant reasoning path and tend to assume that their
+    peers share their view; Exploratory Agents are perturbed away from that path and,
+    when they recognize the majority''s error, can anticipate it. AceMAD elicits this
+    second-order information through peer prediction: every agent also predicts the
+    average belief of its peers, the prediction is scored with a Brier-type proper
+    score (the ACE Score), and agents with better-calibrated predictions receive multiplicatively
+    larger influence (ACE Reweighting). We prove that, when Exploratory Agents maintain
+    a persistent score advantage (an ACE Gap), the aggregate belief becomes a submartingale
+    with positive drift toward the correct answer. On challenging subsets of six benchmarks,
+    AceMAD recovers correct minority answers under correlated errors and outperforms
+    majority voting and existing MAD protocols.'
+  authors: "Yuhan Liu, Juntian Zhang, Yichen Wu, <strong>Martin Tak\xE1\u010D</strong>,\
+    \ Salem Lahlou, Xiuying Chen, Nils Lukas"
+  journal: ICLR 2027
+  keywords:
+  - multi-agent debate
+  - martingale curse
+  - large language model reasoning
+  - epistemic asymmetry
+  - peer prediction
+  - proper scoring rules
+  - correlated errors
+  - belief aggregation
+  - submartingale drift
+  tags:
+  - LLM
+  - Multi-Agent Systems
+  - Uncertainty
+  - Robustness
+  title: 'Breaking the Martingale Curse: Multi-Agent Debate via Epistemic Asymmetry'
+  type: cpaper
+  workshops:
+  - 'ICML 2026 Workshop: Statistical Frameworks for Uncertainty in Agentic Systems
+    (AgenticUQ)'
+  year: '2027'
+- abstract: We study second-order convex optimization under generalized Hessian smoothness,
+    where the local Hessian Lipschitz constant may grow linearly with the gradient
+    norm. For inexact Hessians, we develop adaptive algorithms, including an accelerated
+    Monteiro-Svaiter-type method whose complexity matches the lower bound for second-order
+    methods with $\delta$-inexact Hessians in the classical Lipschitz-Hessian setting.
+    Our methods are parameter-free in the sense that they require no problem-specific
+    parameters as input, including the Hessian inexactness level $\delta$ and smoothness
+    constants. Instead, their backtracking adapts a single regularization parameter
+    that jointly captures Hessian inexactness and local Hessian smoothness. The resulting
+    rates split into two regimes. Far from the solution, the gradient-dependent smoothness
+    term yields geometric convergence. Near the solution, the rate is governed by
+    the ordinary Hessian smoothness and the inexactness level $\delta$, recovering
+    the classical Lipschitz-Hessian guarantees.
+  author_roles:
+  - name: Artem Agafonov
+    role: staff
+  - name: Dmitry Kamzolov
+    role: staff
+  authors: "Artem Agafonov<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, Aslan Ashabokov,\
+    \ Alexander D&#x27;yakonov, <strong>Martin Tak\xE1\u010D</strong>, Alexander Gasnikov,\
+    \ Dmitry Kamzolov<sup class=\"author-role\" title=\"Postdoctoral researcher, research\
+    \ scientist, or engineer in my group\">\u2021</sup>"
+  journal: ICLR 2027
+  keywords:
+  - second-order optimization
+  - generalized smoothness
+  - inexact hessians
+  - parameter-free methods
+  - monteiro-svaiter acceleration
+  - hessian approximation
+  - adaptive regularization
+  - optimal complexity
+  - backtracking
+  - convex optimization
+  pdf: https://arxiv.org/pdf/2609.32977
+  tags:
+  - Optimization
+  - Second-Order Methods
+  - Convex Optimization
+  - Convergence Theory
+  - Adaptive Methods
+  title: Optimal Parameter-Free Second-order Acceleration with Inexact Hessians under
+    Generalized Smoothness
+  type: cpaper
+  year: '2027'
+- abstract: 'The Density Of States (DOS) is a fundamental spectral property of crystalline
+    materials that governs a wide range of chemical, electronic, and optical properties.
+    Despite its importance, fast but accurate DOS prediction based on machine learning
+    remains challenging because it involves a high-dimensional structured target,
+    the physically meaningful features of which depend on subtle relations between
+    crystal structure and energy-resolved electronic states. Existing machine-learning
+    approaches primarily focus on learning strong structural representations from
+    crystal graphs, but often rely on DOS supervision alone and do not fully exploit
+    the transferable information already learned by large pretrained atomistic models.
+    In this work, we present UMA-DOS, a transfer-learning framework for total DOS
+    prediction built on pretrained UMA backbones. UMA-DOS uses a pretrained atomistic
+    encoder to represent crystal structure, aggregates node-level features into a
+    graph-level representation, and maps this representation to an energy-resolved
+    DOS through a structured spectral decoder with explicit shape-amplitude factorization.
+    Under a unified Materials Project evaluation pipeline, UMA-DOS achieves the strongest
+    controlled performance among the reproduced baselines, with its clearest advantages
+    appearing in shape-sensitive measures of spectral fidelity. Transfer ablations
+    further show that the value of pretraining is realized only through downstream
+    adaptation: frozen transfer underperforms scratch training, whereas end-to-end
+    fine-tuning yields the best results. These findings show that pretrained atomistic
+    representations can transfer effectively to total DOS prediction when paired with
+    a shape-aware spectral decoder and adapted end-to-end.'
+  author_roles:
+  - name: Klea Ziu
+    role: student
+  - name: Aidar Alimbayev
+    role: student
+  authors: "Klea Ziu<sup class=\"author-role\" title=\"Supervised student or research\
+    \ mentee\">\u2020</sup>, Ayala V. Cohen, Yusei Ito, Aidar Alimbayev<sup class=\"\
+    author-role\" title=\"Supervised student or research mentee\">\u2020</sup>, Leeor\
+    \ Kronik, <strong>Martin Tak\xE1\u010D</strong>"
+  journal: ICLR 2027
+  keywords:
+  - density of states
+  - transfer learning
+  - pretrained atomistic models
+  - crystalline materials
+  - spectral decoder
+  - graph neural networks
+  - materials project
+  - fine-tuning
+  - electronic structure
+  - foundation models for atoms
+  tags:
+  - Materials Science
+  - Transfer Learning
+  - Scientific Machine Learning
+  - Graph Learning
+  - Deep Learning
+  title: 'UMA-DOS: Transfer Learning from Pretrained Atomistic Models for Density
+    of States Prediction'
+  type: cpaper
+  workshops:
+  - AI for Accelerated Materials Design (AI4Mat) Workshop @ NeurIPS 2026
+  - Women in Machine Learning (WiML) Workshop @ NeurIPS 2026
+  year: '2027'
+- abstract: 'Reinforcement learning for large language models typically maximizes
+    expected return, adding up the probabilities of all successful trajectories. However,
+    the classical sum formulation can only report how often the model policy succeeds,
+    not which solution actually worked, and because probabilities sum to one, reinforcing
+    one solution can make the model forget another that was never shown to be wrong.
+    This makes expected return a poor fit for compositional reasoning, where a solution
+    must be assembled from reasoning steps that the model produces in separate, often
+    failed, attempts but rarely produces together. To address this, we propose Tropical
+    Reinforcement Learning, which rests on a simple change of algebra: instead of
+    adding the probabilities of alternative solutions, we take their maximum, which
+    yields the tropical semiring. The value of a state then becomes the log-probability
+    of its most likely verified solution, together with an explicit path that can
+    be replayed and reused. This enables true composition, since the best prefix and
+    the best suffix meeting at a shared state can be joined even when they come from
+    different rollouts. To put this into practice, we introduce Tropic, a training
+    algorithm for deterministic, resettable environments with verifiable outcomes.
+    On four agentic tasks (Sokoban, Countdown, FrozenLake, WebShop), Tropic outperforms
+    the strongest on-policy baselines by up to 16 percentage points. Changing the
+    algebra of reinforcement learning, not just its estimators, can thus substantially
+    improve compositional reasoning in language models.'
+  author_roles:
+  - name: Arip Asadulaev
+    role: staff
+  authors: "Arip Asadulaev<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, Aladin Djuhera,\
+    \ Karim Salta, Holger Boche, Fakhri Karray, <strong>Martin Tak\xE1\u010D</strong>"
+  journal: ICLR 2027
+  keywords:
+  - tropical semiring
+  - reinforcement learning
+  - large language models
+  - compositional reasoning
+  - verifiable rewards
+  - trajectory composition
+  - on-policy methods
+  - agentic tasks
+  - max-plus algebra
+  - policy optimization
+  tags:
+  - Reinforcement Learning
+  - LLM
+  - Reasoning
+  - Policy Optimization
+  - AI Agents
+  title: Tropical Reinforcement Learning
+  type: cpaper
+  year: '2027'
+- abstract: "Gradient clipping is a standard safeguard for training neural networks\
+    \ under noisy, heavy-tailed stochastic gradients; yet, most clipping rules \n\
+    treat all parameters as vectors and ignore the matrix structure of modern architectures.\
+    \ We show empirically that data outliers often amplify only a small number of\
+    \ \nleading singular values in layer-wise gradient matrices, while the rest of\
+    \ the spectrum remains largely unchanged. Motivated by this phenomenon, we propose\
+    \ spectral clipping, \nwhich stabilizes training by clamping singular values that\
+    \ exceed a threshold while preserving the singular directions. \nThis framework\
+    \ generalizes classical gradient norm clipping and can be easily integrated into\
+    \ existing optimizers. \nWe provide a convergence analysis for non-convex optimization\
+    \ with spectrally clipped SGD, yielding the optimal $O(K^{\\frac{2\u22122\u03B1\
+    }{3\u03B1\u22122}})$ rate for heavy-tailed noise. \nTo minimize hyperparameter\
+    \ tuning, we introduce layer-wise adaptive thresholds based on moving averages\
+    \ or sliding-window quantiles of the top singular values. Finally, we develop\
+    \ efficient implementations that clip only the top r singular values via randomized\
+    \ truncated SVD, avoiding full decompositions for large layers. We demonstrate\
+    \ competitive performance across synthetic heavy-tailed settings and neural network\
+    \ training tasks."
+  author_roles:
+  - name: Alexander Yukhimchuk
+    role: staff
+  - name: Sayantan Choudhury
+    role: staff
+  authors: "Alexander Yukhimchuk<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, Mladen Kolar, <strong>Martin\
+    \ Tak\xE1\u010D</strong>, Sayantan Choudhury<sup class=\"author-role\" title=\"\
+    Postdoctoral researcher, research scientist, or engineer in my group\">\u2021\
+    </sup>"
+  journal: ICLR 2027
+  keywords:
+  - gradient clipping
+  - spectral clipping
+  - matrix-valued parameters
+  - heavy-tailed stochastic gradients
+  - non-convex optimization
+  - clipped sgd
+  - singular value thresholding
+  - randomized truncated svd
+  - adaptive clipping thresholds
+  - layer-wise gradient matrices
+  link: https://arxiv.org/abs/2605.11838
+  pdf: https://arxiv.org/pdf/2605.11838
+  tags:
+  - Optimization
+  - Deep Learning
+  - Robustness
+  - Spectral Methods
+  - Stochastic Optimization
+  title: 'Gradient Clipping Beyond Vector Norms: A Spectral Approach for Matrix-Valued
+    Parameters'
+  type: cpaper
+  year: '2027'
+- abstract: Vision foundation models (VFMs) provide transferable visual representations,
+    but their inference cost limits deployment in many settings. Fine-tuning specializes
+    a VFM without shrinking it; distillation shrinks it, but through expensive teacher-guided
+    training. Structured pruning offers a more direct route by extracting a compact
+    subnetwork from the VFM. However, as compression gets aggressive, existing methods
+    fail because they treat subnetwork selection and recovery as separate axes. Across
+    layers, capacity must follow task sensitivity rather than spread uniformly. Within
+    a layer, a removal cannot be judged by importance alone; its impact also depends
+    on how well the lost contribution can be recovered from what remains. Selection
+    and recovery must therefore be decided jointly. We introduce Carve VFM, which
+    resolves this interdependence. Given a VFM, a calibration set, and a parameter
+    budget, it (i) searches for task-specific capacity allocations across layers;
+    (ii) guides the search via an adaptive recovery-aware fitness criterion and (iii)
+    reconstructs removed behavior through iterative closed-form low-rank corrections
+    merged into the surviving weights. The result is a dense task model produced in
+    minutes on a single GPU, without training. Across twelve benchmarks and four models
+    from DINOv3 and MetaCLIP-2, Carve VFM ranks first among all evaluated structured-pruning
+    methods at every budget, averaging +9.2%; crucially, this margin widens from +3.0%
+    at 35% parameter removal to +16.3% at 70%. Further fine-tuning surpasses the strongest
+    evaluated edge model 88.1% vs. 83.4%, and carved models cut compute and memory
+    while delivering 1.3-2.0x higher GPU throughput than the uncompressed one. These
+    results show that the compact model you need is inside the VFM; it only has to
+    be carved out.
+  authors: "Lotfi Abdelkrim Mecharbat, Abdelrahman Elsayed, Ibrahim Almakky, <strong>Martin\
+    \ Tak\xE1\u010D</strong>, Mohammad Yaqub"
+  journal: ICLR 2027
+  keywords:
+  - vision foundation models
+  - structured pruning
+  - training-free compression
+  - recovery-aware pruning
+  - task-specific compression
+  - low-rank correction
+  - capacity allocation
+  - dinov3
+  - metaclip
+  - inference efficiency
+  tags:
+  - Computer Vision
+  - Model Compression
+  - Foundation Models
+  - Model Efficiency
+  - Low-Rank Methods
+  title: 'Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific
+    Compression of Vision Foundation Models'
+  type: cpaper
+  year: '2027'
+- abstract: 'Well-log interpretation requires reasoning over long, multivariate, depth-indexed
+    measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing
+    zones, estimate reserves, and plan well completions. Although large language models
+    (LLMs) could accelerate this process, how well they handle it is largely unknown.
+    We introduce WellLogBench, the first expert-reviewed benchmark for this task,
+    built with over 1,000 hours of expert review: 1,075 validated QA pairs across
+    six petrophysical categories and three reasoning levels, from single-formation
+    interpretation to cross-formation and multi-well synthesis. To make raw LAS logs
+    usable by LLMs, we develop Petrophys, a Python petrophysics library that turns
+    million-token depth-indexed logs into compact, lithology-aware structured contexts
+    with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the
+    context supplied to the model by 73.5%. We also present WellLog-LLM, a domain-specialized
+    model trained with direct preference optimization (DPO) and group relative policy
+    optimization (GRPO), then refined through inference-time Group Relative Context
+    Optimization (GRCO). Across 15 evaluated LLMs and VLMs, GPT-5.6 Luna (high) leads
+    the public and private splits at 70.4 and 69.3 Overall score. Our WellLog-LLM
+    reaches 66.0 and 66.4 Overall, outperforming the 1T-parameter open-weight Kimi-K2.6
+    (65.0 and 65.2) despite having approximately 37x fewer parameters. Under the same
+    DFS context, it raises the Overall score of its Qwen3.5-27B base model from 56.3
+    to 66.0. We will open-source the benchmark, code, and model weights, providing
+    a reproducible foundation for grounded petrophysical reasoning.'
+  authors: "Sambal Shikhar, Lee Ming Xiang, Zhaksylyk Kabashev, Jean Lahoud, Sandesh\
+    \ Bharadwaj, Sunil Kumar Sahu, Onkar Pandit, <strong>Martin Tak\xE1\u010D</strong>,\
+    \ Rao Muhammad Anwer, Federico Castanedo, Hisham Cholakkal"
+  journal: ICLR 2027
+  keywords:
+  - well-log interpretation
+  - petrophysical reasoning
+  - domain-specialized llm
+  - benchmark
+  - scientific question answering
+  - context optimization
+  - direct preference optimization
+  - grpo
+  - oil and gas
+  - long-context reasoning
+  tags:
+  - LLM
+  - Benchmarking
+  - Reasoning
+  - Scientific Machine Learning
+  - Natural Language Processing
+  title: Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log
+    Interpretation
+  type: cpaper
+  year: '2027'
+- abstract: We determine the worst-case behavior of the heavy-ball method on smooth
+    strongly convex functions, first for Polyak's quadratic-optimal parameters and
+    then for arbitrary constant parameters. For Polyak's tuning, the exact dimension-uniform
+    exponential rate is the largest growth factor of an interpolable mixture of rotating
+    geometric sequences. Four algebraic families determine this rate at every condition
+    number. Two frequencies suffice, and one function in dimension five attains the
+    rate at every horizon up to constant factors. We recover the sharp convergence
+    threshold $9+4\sqrt5$ of Badithela and Seiler. For general tunings, an exact linear
+    feasibility criterion characterizes dimension-uniform linear convergence through
+    the angle between the characteristic polynomials of the two extreme quadratics.
+    This gives a continuous condition-number threshold and resolves the second heavy-ball
+    riddle of Goujaud, Taylor and Dieuleveut. The regions between consecutive cycle
+    tongues are Farey gaps, each containing convergent and divergent tunings. Regular
+    portions of the threshold surface are analytic plateaus with fixed periodic frequency
+    support. Every rational rotation number in a gap anchors a single-harmonic plateau;
+    mixed-harmonic plateaus and an exact two-lag threshold point also occur. Along
+    tongue edges, explicit multiplier inequalities and second-order expansions of
+    competing Farey fans bound the transition from single-harmonic to mixed-harmonic
+    extremals. The rate bounds and the extremal constructions follow from a common
+    interpolation and separation argument that preserves initialization with zero
+    momentum.
+  author_roles:
+  - name: Dmitry Pasechnyuk-Vilensky
+    role: student
+  authors: "Dmitry Pasechnyuk-Vilensky<sup class=\"author-role\" title=\"Supervised\
+    \ student or research mentee\">\u2020</sup>, <strong>Martin Tak\xE1\u010D</strong>"
+  journal: arXiv
+  keywords:
+  - rate
+  - threshold
+  - every
+  - exact
+  - heavy-ball
+  - arxiv
+  - between
+  - constant
+  - convergence
+  - determine
+  link: https://arxiv.org/abs/2610.09912
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2610.09912v2
+  tags:
+  - Optimization
+  - Reinforcement Learning
+  title: Two Answers on Heavy-Ball Dynamics
+  type: tpaper
+  year: '2026'
+- abstract: 'Petroleum-engineering search exposes a supervision gap for strong general
+    retrievers: relevant evidence exists in public web text, but domain relevance
+    labels are scarce. To address this gap, we propose PETRA, a large-scale Petroleum
+    Engineering Text for Retrieval Adaptation dataset and pipeline that converts noisy
+    public web data into a curated domain corpus and synthetic supervision for dense
+    retrieval and reranking. PETRA contains 1.36M curated chunks, approximately 2B
+    token equivalents, $\approx$859k, embedding training rows from $\approx$224k anchors,
+    and roughly 400k teacher-scored reranker candidate rows. Its construction combines
+    high-recall energy-domain curation, an energy-domain classifier with 98.4% test
+    accuracy, chunk-grounded query generation, LLM-written hard negatives, and retrieval-mined
+    candidate lists. PETRA improves first-stage in-domain Normalized Discounted Cumulative
+    Gain (nDCG) from 0.703 to 0.763 through score fusion. Reranker adaptation improves
+    the public Earth Science benchmark by 44% relative and a six-task reasoning-intensive
+    panel by 23%. Failed training recipes show that high train-holdout accuracy on
+    synthetic labels does not predict retrieval gains; retrieval-mined data helps
+    only after being repackaged as teacher-scored candidate lists sampled from the
+    inference-time candidate distribution.'
+  author_roles:
+  - name: Kirill Dubovikov
+    role: staff
+  - name: Omar El Mansouri
+    role: staff
+  - name: Hachem Madmoun
+    role: staff
+  - name: Yanda Li
+    role: staff
+  - name: Aya El Mir
+    role: staff
+  authors: "Kirill Dubovikov<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, Omar El Mansouri<sup\
+    \ class=\"author-role\" title=\"Postdoctoral researcher, research scientist, or\
+    \ engineer in my group\">\u2021</sup>, Hachem Madmoun<sup class=\"author-role\"\
+    \ title=\"Postdoctoral researcher, research scientist, or engineer in my group\"\
+    >\u2021</sup>, Yanda Li<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, Sandeep Kumar, Aya\
+    \ El Mir<sup class=\"author-role\" title=\"Postdoctoral researcher, research scientist,\
+    \ or engineer in my group\">\u2021</sup>, Supriyo Ghosh, Writabrata Bhattacharya,\
+    \ Adrian Garcia-Garcia, Onkar Pandit, Sunil Kumar Sahu, Federico Castanedo, Larry\
+    \ Murray, <strong>Martin Tak\xE1\u010D</strong>, Salem Lahlou"
+  journal: arXiv
+  keywords:
+  - candidate
+  - petra
+  - adaptation
+  - domain
+  - public
+  - retrieval
+  - text
+  - accuracy
+  - approx
+  - arxiv
+  link: https://arxiv.org/abs/2606.24346
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2606.24346v1
+  tags:
+  - LLM
+  - Computer Vision
+  - Energy Systems
+  title: 'PETRA: Transforming Web Text for Petroleum-Engineering Domain Adaptation'
+  type: tpaper
+  year: '2026'
+- abstract: "Second-order methods for smooth monotone variational inequalities reach\
+    \ the optimal rate $O(T^{-3/2})$, but a distributed exact Jacobian costs $d$ times\
+    \ more communication than an operator value. We show that similarity does part\
+    \ of the work for free: if the server's Jacobian differs from the global one by\
+    \ at most $\u03B2$, using it gives $O(L_1D^3T^{-3/2}+\u03B2D^2T^{-1})$ at first-order\
+    \ communication cost. A quasi-Newton approximation of the residual Jacobian $\\\
+    nabla F-\\nabla F_1$, built from secants already communicated, improves the model\
+    \ but cannot remove the $T^{-1}$ term, because any uniform bound on the Jacobian\
+    \ error leaves it in the rate. We therefore certify the surrogate only along the\
+    \ candidate step: one Jacobian-vector product tests it, and a failed test is reused\
+    \ as an exact correction. This attains the exact rate $O(L_1D^3T^{-3/2})$ while\
+    \ transmitting only vectors. Experiments on LIBSVM and synthetic instances measure\
+    \ accuracy against communication."
+  authors: "Ewsey R. Obzherin, Roman M. Mozhaev, Alexander V. Gasnikov, <strong>Martin\
+    \ Tak\xE1\u010D</strong>, Artem A. Agafonov, Dmitry I. Kamzolov"
+  journal: arXiv
+  keywords:
+  - jacobian
+  - communication
+  - exact
+  - rate
+  - arxiv
+  - distributed
+  - inequalities
+  - nabla
+  - only
+  - quasi-newton
+  link: https://arxiv.org/abs/2609.22481
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2609.22481v1
+  tags:
+  - Optimization
+  - Distributed Optimization
+  title: Certified Residual Quasi-Newton Methods for Distributed Variational Inequalities
+  type: tpaper
+  year: '2026'
+- abstract: We consider distributed stochastic convex optimization with a fixed budget
+    of $N$ independent samples split among $m$ workers. Sample average approximation
+    reduces the problem to a regularized finite-sum problem whose local Hessians are
+    statistically similar. This allows the Hessian of the local objective at the server
+    to be used as an inexact Hessian of the global objective, while the workers communicate
+    only gradients. We apply the optimal accelerated inexact Newton extragradient
+    method of (Chen et al., 2026) and propose its distributed restarted variant for
+    the strongly convex empirical problem. The method reaches the statistical accuracy
+    of order $N^{-1/2}$ in $\widetilde O\left(\max\{N^{1/7},m^{1/4}\}\right)$ communication
+    rounds. Hence, with $m=N^{4/7}$ workers, it requires $\widetilde O\left(N^{1/7}\right)$
+    rounds, improving the dependence on the total sample size from $\widetilde O\left(N^{1/6}\right)$
+    for the previous accelerated cubic Newton construction of (Agafonov et al., 2021).
+    Each iteration uses two gradient aggregation rounds and does not require Hessian
+    communication.
+  authors: "Yury A. Sokolov, Maxim K. Mashtaler, Alexander V. Gasnikov, <strong>Martin\
+    \ Tak\xE1\u010D</strong>, Dmitry I. Kamzolov, Artem D. Agafonov"
+  journal: arXiv
+  keywords:
+  - distributed
+  - hessian
+  - inexact
+  - left
+  - right
+  - rounds
+  - widetilde
+  - workers
+  - accelerated
+  - arxiv
+  link: https://arxiv.org/abs/2609.21878
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2609.21878v1
+  tags:
+  - Optimization
+  - Distributed Optimization
+  - Stochastic Methods
+  title: Application of Optimal Inexact Second-Order Acceleration to Distributed Stochastic
+    Optimization under Statistical Similarity
+  type: tpaper
+  year: '2026'
+- abstract: 'Discrete diffusion models now match autoregressive language models on
+    several benchmarks, while the question of how best to train them has received
+    far less attention: the optimizer is inherited from one paper to the next and
+    never compared. New optimizers, meanwhile, are validated almost exclusively on
+    autoregressive pretraining, a different objective on a different loss surface.
+    We present a controlled optimizer benchmark across four diffusion formulations,
+    to our knowledge the first for discrete diffusion: seven optimizers (AdamW, Lion,
+    Muon, SOAP, MARS, MARS-M, Schedule-Free) on masked diffusion (text8), uniform
+    diffusion (QM9, and LM1B through the Gaussian duality) and Gaussian diffusion
+    on images (CelebA-64), each on a task with published reference values. Every optimizer
+    receives the same search protocol, and every winner is retrained at the full budget
+    with three seeds. AdamW is a strong default but not always the right choice: it
+    is beaten by a resolved margin on two of the four tasks, and the winner changes
+    with the formulation, so the optimizer deserves the same care as the rest of the
+    training recipe. Notably, methods validated on autoregressive language model pretraining
+    transfer well: Muon, MARS-M and SOAP each beat the tuned AdamW on at least one
+    diffusion formulation. The benchmark, all runs and every figure are reproducible
+    end to end from the released code at https://github.com/armanbolatov/diffusion-baselines.'
+  author_roles:
+  - name: Arman Bolatov
+    role: student
+  - name: Abduragim Shtanchaev
+    role: student
+  authors: "Arman Bolatov<sup class=\"author-role\" title=\"Supervised student or\
+    \ research mentee\">\u2020</sup>, Egor Shulgin, David Li, Abduragim Shtanchaev<sup\
+    \ class=\"author-role\" title=\"Supervised student or research mentee\">\u2020\
+    </sup>, Sebastian U. Stich, Maxim Panov, Eric Moulines, Peter Richt\xE1rik, <strong>Martin\
+    \ Tak\xE1\u010D</strong>"
+  journal: arXiv
+  keywords:
+  - diffusion
+  - optimizer
+  - adamw
+  - autoregressive
+  - benchmark
+  - every
+  - optimizers
+  - arxiv
+  - controlled
+  - different
+  link: https://arxiv.org/abs/2609.23055
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2609.23055v1
+  tags:
+  - LLM
+  - Computer Vision
+  - Generative Models
+  - Control
+  title: 'Optimizers for Diffusion Models: A Controlled Benchmark'
+  type: tpaper
+  year: '2026'
 - abstract: "Momentum methods with the same slow dynamics can have different worst-case\
     \ rates on smooth strongly convex functions. We identify a half-step phase barrier\
     \ in the gradient query that governs this difference. For momentum with extrapolation\
@@ -96,7 +666,11 @@
     at benign sparsity but becomes substantially more robust from 70% onward. This
     high-sparsity advantage largely persists after posterior distillation across four
     of five models and translates into improved retention of aggregate zero-shot accuracy.'
-  authors: "Nicol\xE1s Mauricio Cuadrado \xC1vila, Ivo Gollini Navarrete, <strong>Martin\
+  author_roles:
+  - name: "Nicol\xE1s Mauricio Cuadrado \xC1vila"
+    role: student
+  authors: "Nicol\xE1s Mauricio Cuadrado \xC1vila<sup class=\"author-role\" title=\"\
+    Supervised student or research mentee\">\u2020</sup>, Ivo Gollini Navarrete, <strong>Martin\
     \ Tak\xE1\u010D</strong>, Samuel Horv\xE1th"
   journal: arXiv
   keywords:
@@ -260,61 +834,6 @@
   workshops:
   - AI for Drug Discovery (AI4DD) Workshop @ NeurIPS 2026
   - 2nd Workshop on Simulations for Biology and Chemistry (SimBioChem) @ NeurIPS 2026
-  year: '2026'
-- abstract: 'The Density Of States (DOS) is a fundamental spectral property of crystalline
-    materials that governs a wide range of chemical, electronic, and optical properties.
-    Despite its importance, fast but accurate DOS prediction based on machine learning
-    remains challenging because it involves a high-dimensional structured target,
-    the physically meaningful features of which depend on subtle relations between
-    crystal structure and energy-resolved electronic states. Existing machine-learning
-    approaches primarily focus on learning strong structural representations from
-    crystal graphs, but often rely on DOS supervision alone and do not fully exploit
-    the transferable information already learned by large pretrained atomistic models.
-    In this work, we present UMA-DOS, a transfer-learning framework for total DOS
-    prediction built on pretrained UMA backbones. UMA-DOS uses a pretrained atomistic
-    encoder to represent crystal structure, aggregates node-level features into a
-    graph-level representation, and maps this representation to an energy-resolved
-    DOS through a structured spectral decoder with explicit shape-amplitude factorization.
-    Under a unified Materials Project evaluation pipeline, UMA-DOS achieves the strongest
-    controlled performance among the reproduced baselines, with its clearest advantages
-    appearing in shape-sensitive measures of spectral fidelity. Transfer ablations
-    further show that the value of pretraining is realized only through downstream
-    adaptation: frozen transfer underperforms scratch training, whereas end-to-end
-    fine-tuning yields the best results. These findings show that pretrained atomistic
-    representations can transfer effectively to total DOS prediction when paired with
-    a shape-aware spectral decoder and adapted end-to-end.'
-  author_roles:
-  - name: Klea Ziu
-    role: student
-  - name: Aidar Alimbayev
-    role: student
-  authors: "Klea Ziu<sup class=\"author-role\" title=\"Supervised student or research\
-    \ mentee\">\u2020</sup>, Ayala V. Cohen, Yusei Ito, Aidar Alimbayev<sup class=\"\
-    author-role\" title=\"Supervised student or research mentee\">\u2020</sup>, Leeor\
-    \ Kronik, <strong>Martin Tak\xE1\u010D</strong>"
-  keywords:
-  - density of states
-  - transfer learning
-  - pretrained atomistic models
-  - crystalline materials
-  - spectral decoder
-  - graph neural networks
-  - materials project
-  - fine-tuning
-  - electronic structure
-  - foundation models for atoms
-  tags:
-  - Materials Science
-  - Transfer Learning
-  - Scientific Machine Learning
-  - Graph Learning
-  - Deep Learning
-  title: 'UMA-DOS: Transfer Learning from Pretrained Atomistic Models for Density
-    of States Prediction'
-  type: cpaper
-  workshops:
-  - AI for Accelerated Materials Design (AI4Mat) Workshop @ NeurIPS 2026
-  - Women in Machine Learning (WiML) Workshop @ NeurIPS 2026
   year: '2026'
 - abstract: 'Discrete diffusion models now match autoregressive language models on
     several benchmarks, while the question of how best to train them has received
@@ -612,143 +1131,6 @@
   title: Representing Uncertainty in Stochastic Programming Using SPNs
   type: tpaper
   year: '2026'
-- abstract: We study second-order convex optimization under generalized Hessian smoothness,
-    where the local Hessian Lipschitz constant may grow linearly with the gradient
-    norm. For inexact Hessians, we develop adaptive algorithms, including an accelerated
-    Monteiro-Svaiter-type method whose complexity matches the lower bound for second-order
-    methods with $\delta$-inexact Hessians in the classical Lipschitz-Hessian setting.
-    Our methods are parameter-free in the sense that they require no problem-specific
-    parameters as input, including the Hessian inexactness level $\delta$ and smoothness
-    constants. Instead, their backtracking adapts a single regularization parameter
-    that jointly captures Hessian inexactness and local Hessian smoothness. The resulting
-    rates split into two regimes. Far from the solution, the gradient-dependent smoothness
-    term yields geometric convergence. Near the solution, the rate is governed by
-    the ordinary Hessian smoothness and the inexactness level $\delta$, recovering
-    the classical Lipschitz-Hessian guarantees.
-  author_roles:
-  - name: Artem Agafonov
-    role: staff
-  - name: Dmitry Kamzolov
-    role: staff
-  authors: "Artem Agafonov<sup class=\"author-role\" title=\"Postdoctoral researcher,\
-    \ research scientist, or engineer in my group\">\u2021</sup>, Aslan Ashabokov,\
-    \ Alexander D&#x27;yakonov, <strong>Martin Tak\xE1\u010D</strong>, Alexander Gasnikov,\
-    \ Dmitry Kamzolov<sup class=\"author-role\" title=\"Postdoctoral researcher, research\
-    \ scientist, or engineer in my group\">\u2021</sup>"
-  keywords:
-  - second-order optimization
-  - generalized smoothness
-  - inexact hessians
-  - parameter-free methods
-  - monteiro-svaiter acceleration
-  - hessian approximation
-  - adaptive regularization
-  - optimal complexity
-  - backtracking
-  - convex optimization
-  pdf: https://arxiv.org/pdf/2609.32977
-  tags:
-  - Optimization
-  - Second-Order Methods
-  - Convex Optimization
-  - Convergence Theory
-  - Adaptive Methods
-  title: Optimal Parameter-Free Second-order Acceleration with Inexact Hessians under
-    Generalized Smoothness
-  type: tpaper
-  year: '2026'
-- abstract: 'Reinforcement learning for large language models typically maximizes
-    expected return, adding up the probabilities of all successful trajectories. However,
-    the classical sum formulation can only report how often the model policy succeeds,
-    not which solution actually worked, and because probabilities sum to one, reinforcing
-    one solution can make the model forget another that was never shown to be wrong.
-    This makes expected return a poor fit for compositional reasoning, where a solution
-    must be assembled from reasoning steps that the model produces in separate, often
-    failed, attempts but rarely produces together. To address this, we propose Tropical
-    Reinforcement Learning, which rests on a simple change of algebra: instead of
-    adding the probabilities of alternative solutions, we take their maximum, which
-    yields the tropical semiring. The value of a state then becomes the log-probability
-    of its most likely verified solution, together with an explicit path that can
-    be replayed and reused. This enables true composition, since the best prefix and
-    the best suffix meeting at a shared state can be joined even when they come from
-    different rollouts. To put this into practice, we introduce Tropic, a training
-    algorithm for deterministic, resettable environments with verifiable outcomes.
-    On four agentic tasks (Sokoban, Countdown, FrozenLake, WebShop), Tropic outperforms
-    the strongest on-policy baselines by up to 16 percentage points. Changing the
-    algebra of reinforcement learning, not just its estimators, can thus substantially
-    improve compositional reasoning in language models.'
-  author_roles:
-  - name: Arip Asadulaev
-    role: staff
-  authors: "Arip Asadulaev<sup class=\"author-role\" title=\"Postdoctoral researcher,\
-    \ research scientist, or engineer in my group\">\u2021</sup>, Aladin Djuhera,\
-    \ Karim Salta, Holger Boche, Fakhri Karray, <strong>Martin Tak\xE1\u010D</strong>"
-  keywords:
-  - tropical semiring
-  - reinforcement learning
-  - large language models
-  - compositional reasoning
-  - verifiable rewards
-  - trajectory composition
-  - on-policy methods
-  - agentic tasks
-  - max-plus algebra
-  - policy optimization
-  tags:
-  - Reinforcement Learning
-  - LLM
-  - Reasoning
-  - Policy Optimization
-  - AI Agents
-  title: Tropical Reinforcement Learning
-  type: tpaper
-  year: '2026'
-- abstract: Vision foundation models (VFMs) provide transferable visual representations,
-    but their inference cost limits deployment in many settings. Fine-tuning specializes
-    a VFM without shrinking it; distillation shrinks it, but through expensive teacher-guided
-    training. Structured pruning offers a more direct route by extracting a compact
-    subnetwork from the VFM. However, as compression gets aggressive, existing methods
-    fail because they treat subnetwork selection and recovery as separate axes. Across
-    layers, capacity must follow task sensitivity rather than spread uniformly. Within
-    a layer, a removal cannot be judged by importance alone; its impact also depends
-    on how well the lost contribution can be recovered from what remains. Selection
-    and recovery must therefore be decided jointly. We introduce Carve VFM, which
-    resolves this interdependence. Given a VFM, a calibration set, and a parameter
-    budget, it (i) searches for task-specific capacity allocations across layers;
-    (ii) guides the search via an adaptive recovery-aware fitness criterion and (iii)
-    reconstructs removed behavior through iterative closed-form low-rank corrections
-    merged into the surviving weights. The result is a dense task model produced in
-    minutes on a single GPU, without training. Across twelve benchmarks and four models
-    from DINOv3 and MetaCLIP-2, Carve VFM ranks first among all evaluated structured-pruning
-    methods at every budget, averaging +9.2%; crucially, this margin widens from +3.0%
-    at 35% parameter removal to +16.3% at 70%. Further fine-tuning surpasses the strongest
-    evaluated edge model 88.1% vs. 83.4%, and carved models cut compute and memory
-    while delivering 1.3-2.0x higher GPU throughput than the uncompressed one. These
-    results show that the compact model you need is inside the VFM; it only has to
-    be carved out.
-  authors: "Lotfi Abdelkrim Mecharbat, Abdelrahman Elsayed, Ibrahim Almakky, <strong>Martin\
-    \ Tak\xE1\u010D</strong>, Mohammad Yaqub"
-  keywords:
-  - vision foundation models
-  - structured pruning
-  - training-free compression
-  - recovery-aware pruning
-  - task-specific compression
-  - low-rank correction
-  - capacity allocation
-  - dinov3
-  - metaclip
-  - inference efficiency
-  tags:
-  - Computer Vision
-  - Model Compression
-  - Foundation Models
-  - Model Efficiency
-  - Low-Rank Methods
-  title: 'Carve VFM: Carving Specialists out of Generalists, Automatic Task-Specific
-    Compression of Vision Foundation Models'
-  type: tpaper
-  year: '2026'
 - abstract: Large-scale pretraining endows vision foundation models (VFMs) with rich,
     transferable visual knowledge, yet their compute and memory costs put much of
     it out of reach in practice. Knowledge distillation compresses this knowledge
@@ -834,51 +1216,6 @@
   - Multimodal Learning
   - Scientific Machine Learning
   title: 'OmniSpecGen: Where to Fuse Multimodal Spectra for Molecular Structure Prediction'
-  type: tpaper
-  year: '2026'
-- abstract: 'Well-log interpretation requires reasoning over long, multivariate, depth-indexed
-    measurements. The oil and gas industry relies on it to identify hydrocarbon-bearing
-    zones, estimate reserves, and plan well completions. Although large language models
-    (LLMs) could accelerate this process, how well they handle it is largely unknown.
-    We introduce WellLogBench, the first expert-reviewed benchmark for this task,
-    built with over 1,000 hours of expert review: 1,075 validated QA pairs across
-    six petrophysical categories and three reasoning levels, from single-formation
-    interpretation to cross-formation and multi-well synthesis. To make raw LAS logs
-    usable by LLMs, we develop Petrophys, a Python petrophysics library that turns
-    million-token depth-indexed logs into compact, lithology-aware structured contexts
-    with reproducible calculations; Dynamic Feature Selection (DFS) then cuts the
-    context supplied to the model by 73.5%. We also present WellLog-LLM, a domain-specialized
-    model trained with direct preference optimization (DPO) and group relative policy
-    optimization (GRPO), then refined through inference-time Group Relative Context
-    Optimization (GRCO). Across 15 evaluated LLMs and VLMs, GPT-5.6 Luna (high) leads
-    the public and private splits at 70.4 and 69.3 Overall score. Our WellLog-LLM
-    reaches 66.0 and 66.4 Overall, outperforming the 1T-parameter open-weight Kimi-K2.6
-    (65.0 and 65.2) despite having approximately 37x fewer parameters. Under the same
-    DFS context, it raises the Overall score of its Qwen3.5-27B base model from 56.3
-    to 66.0. We will open-source the benchmark, code, and model weights, providing
-    a reproducible foundation for grounded petrophysical reasoning.'
-  authors: "Sambal Shikhar, Lee Ming Xiang, Zhaksylyk Kabashev, Jean Lahoud, Sandesh\
-    \ Bharadwaj, Sunil Kumar Sahu, Onkar Pandit, <strong>Martin Tak\xE1\u010D</strong>,\
-    \ Rao Muhammad Anwer, Federico Castanedo, Hisham Cholakkal"
-  keywords:
-  - well-log interpretation
-  - petrophysical reasoning
-  - domain-specialized llm
-  - benchmark
-  - scientific question answering
-  - context optimization
-  - direct preference optimization
-  - grpo
-  - oil and gas
-  - long-context reasoning
-  tags:
-  - LLM
-  - Benchmarking
-  - Reasoning
-  - Scientific Machine Learning
-  - Natural Language Processing
-  title: Expert-Reviewed Benchmark and Domain-Specialized LLM for Subsurface Well-Log
-    Interpretation
   type: tpaper
   year: '2026'
 - abstract: Conversational agents increasingly sell products and services, and to
@@ -1226,8 +1563,16 @@
     and putative TF-TF interactions. These results position EpiBinder as a practical
     framework for modeling and exploring the local regulatory grammar underlying cell-type-specific
     TF occupancy.
-  authors: "R. Solozabal, A. Baichorov, I. Miodownik, T. Avioz, L. Song, M. Matabuena,\
-    \ <strong>Martin Tak\xE1\u010D</strong>, A. Afek"
+  author_roles:
+  - name: R. Solozabal
+    role: staff
+  - name: A. Baichorov
+    role: student
+  authors: "R. Solozabal<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, A. Baichorov<sup\
+    \ class=\"author-role\" title=\"Supervised student or research mentee\">\u2020\
+    </sup>, I. Miodownik, T. Avioz, L. Song, M. Matabuena, <strong>Martin Tak\xE1\u010D\
+    </strong>, A. Afek"
   journal: bioRxiv
   keywords:
   - transcription factor binding
@@ -1802,50 +2147,6 @@
     Learning'
   type: cpaper
   year: '2026'
-- abstract: 'Multi-Agent Debate(MAD) has emerged as a promising paradigm for enhancing
-    large language model reasoning. However, recent work reveals a limitation: standard
-    MAD cannot improve belief correctness beyond majority voting; we refer to this
-    as the Martingale Curse. This curse arises because correlated errors cause agents
-    to converge toward erroneous consensus, where debate merely reinforces collective
-    mistakes rather than filtering noise. We propose AceMAD, a framework that breaks
-    the Martingale Curse by harnessing asymmetric cognitive potential energy to transform
-    MAD from a random walk into a directed convergence process with positive drift.
-    Through a peer-prediction mechanism, agents forecast their peers'' belief distributions,
-    revealing asymmetric cognitive potential: truth-holders not only know the correct
-    answer but also anticipate the crowd''s misconceptions, while the hallucinating
-    majority remains blind to their collective error. This asymmetry creates a potential
-    energy gap that we quantify via strictly proper scoring rules. We prove this cognitive
-    potential manifests as information-theoretic superiority and, under nonlinear
-    aggregation, converts into submartingale drift toward truth, directly breaking
-    the Martingale Curse. Experiments on challenging subsets across six benchmarks
-    show AceMAD recovers sparse truth signals even when initial majorities are incorrect,
-    substantially outperforming baseline methods.'
-  authors: "Yuhan Liu, Juntian Zhang, Yichen Wu, <strong>Martin Tak\xE1\u010D</strong>,\
-    \ Salem Lahlou, Xiuying Chen, Nils Lukas"
-  journal: 'ICML 2026 Workshop: Statistical Frameworks for Uncertainty in Agentic
-    Systems (AgenticUQ)'
-  keywords:
-  - multi-agent debate
-  - asymmetric cognitive potential energy
-  - martingale curse
-  - peer prediction
-  - belief distributions
-  - strictly proper scoring rules
-  - correlated errors
-  - nonlinear aggregation
-  - submartingale drift
-  - sparse truth signals
-  - hallucinating majority
-  - information-theoretic superiority
-  tags:
-  - LLM
-  - Multi-Agent Systems
-  - Uncertainty
-  - Robustness
-  title: 'Breaking the Martingale Curse: Multi-Agent Debate via Asymmetric Cognitive
-    Potential Energy'
-  type: cpaper
-  year: '2026'
 - abstract: Offline goal-conditioned reinforcement learning requires both long-horizon
     reachability estimates and local action comparisons. Dual goal representations
     provide value fields that capture global goal reachability, but they do not directly
@@ -1939,57 +2240,6 @@
   - Attention
   title: Revisiting the Form of Attention with Positional Encoding for Molecular Structures
   type: cpaper
-  year: '2026'
-- abstract: "Gradient clipping is a standard safeguard for training neural networks\
-    \ under noisy, heavy-tailed stochastic gradients; yet, most clipping rules \n\
-    treat all parameters as vectors and ignore the matrix structure of modern architectures.\
-    \ We show empirically that data outliers often amplify only a small number of\
-    \ \nleading singular values in layer-wise gradient matrices, while the rest of\
-    \ the spectrum remains largely unchanged. Motivated by this phenomenon, we propose\
-    \ spectral clipping, \nwhich stabilizes training by clamping singular values that\
-    \ exceed a threshold while preserving the singular directions. \nThis framework\
-    \ generalizes classical gradient norm clipping and can be easily integrated into\
-    \ existing optimizers. \nWe provide a convergence analysis for non-convex optimization\
-    \ with spectrally clipped SGD, yielding the optimal $O(K^{\\frac{2\u22122\u03B1\
-    }{3\u03B1\u22122}})$ rate for heavy-tailed noise. \nTo minimize hyperparameter\
-    \ tuning, we introduce layer-wise adaptive thresholds based on moving averages\
-    \ or sliding-window quantiles of the top singular values. Finally, we develop\
-    \ efficient implementations that clip only the top r singular values via randomized\
-    \ truncated SVD, avoiding full decompositions for large layers. We demonstrate\
-    \ competitive performance across synthetic heavy-tailed settings and neural network\
-    \ training tasks."
-  author_roles:
-  - name: Alexander Yukhimchuk
-    role: staff
-  - name: Sayantan Choudhury
-    role: staff
-  authors: "Alexander Yukhimchuk<sup class=\"author-role\" title=\"Postdoctoral researcher,\
-    \ research scientist, or engineer in my group\">\u2021</sup>, Mladen Kolar, <strong>Martin\
-    \ Tak\xE1\u010D</strong>, Sayantan Choudhury<sup class=\"author-role\" title=\"\
-    Postdoctoral researcher, research scientist, or engineer in my group\">\u2021\
-    </sup>"
-  keywords:
-  - gradient clipping
-  - spectral clipping
-  - matrix-valued parameters
-  - heavy-tailed stochastic gradients
-  - non-convex optimization
-  - clipped sgd
-  - singular value thresholding
-  - randomized truncated svd
-  - adaptive clipping thresholds
-  - layer-wise gradient matrices
-  link: https://arxiv.org/abs/2605.11838
-  pdf: https://arxiv.org/pdf/2605.11838
-  tags:
-  - Optimization
-  - Deep Learning
-  - Robustness
-  - Spectral Methods
-  - Stochastic Optimization
-  title: 'Gradient Clipping Beyond Vector Norms: A Spectral Approach for Matrix-Valued
-    Parameters'
-  type: tpaper
   year: '2026'
 - abstract: "The accelerating shift toward low-carbon power systems, together with\
     \ the widespread adoption of behind-the-meter technologies such as rooftop solar\
@@ -3312,6 +3562,8 @@
     \ Lashen<sup class=\"author-role\" title=\"Supervised student or research mentee\"\
     >\u2020</sup>, Alya Almsouti, <strong>Martin Tak\xE1\u010D</strong>, Mohammad\
     \ Yaqub"
+  journal: International Conference on Medical Image Computing and Computer-Assisted
+    Intervention  (MICCAI 2026)
   keywords:
   - vision foundation models
   - parameter-efficient fine-tuning
@@ -3323,15 +3575,16 @@
   - cross-domain transfer
   - fixed epoch budget
   - fast convergence
+  pdf: https://papers.miccai.org/miccai-2026/paper/4389_paper.pdf
   tags:
   - Computer Vision
   - Foundation Models
   - Meta-Learning
   - Optimization
   - Transfer Learning
-  title: 'Adapt to All Needs (ATAN): Meta-learned Efficient Adaptation of Vision Foundation
-    Models'
-  type: tpaper
+  title: 'MetaVFM: Meta-Learned Efficient Adaptation of Vision Foundation Models for
+    Medical Imaging'
+  type: cpaper
   year: '2025'
 - abstract: 'Optimization lies at the core of modern deep learning, yet existing methods
     often
@@ -4068,9 +4321,13 @@
   author_roles:
   - name: Farshed Abdukhakimov
     role: student
+  - name: "Slavom\u0131r Hanzely"
+    role: staff
   authors: "Farshed Abdukhakimov<sup class=\"author-role\" title=\"Supervised student\
     \ or research mentee\">\u2020</sup>, Cuong Anh Pham, Samuel Horv\xE1th, <strong>Martin\
-    \ Tak\xE1\u010D</strong>, Slavom\u0131r Hanzely"
+    \ Tak\xE1\u010D</strong>, Slavom\u0131r Hanzely<sup class=\"author-role\" title=\"\
+    Postdoctoral researcher, research scientist, or engineer in my group\">\u2021\
+    </sup>"
   keywords:
   - polyak stepsize
   - gradient descent

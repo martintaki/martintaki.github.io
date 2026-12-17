@@ -1,3 +1,47 @@
+- body: 'I am delighted to share that seven of our papers have been accepted to ICLR
+    2027. I am grateful to my students, postdocs, and collaborators for their outstanding
+    work on these projects.<br/><br/>Accepted papers:<br/>1. Breaking the Martingale
+    Curse: Multi-Agent Debate via Epistemic Asymmetry, with Yuhan Liu, Juntian Zhang,
+    Yichen Wu, Salem Lahlou, Xiuying Chen, and Nils Lukas.<br/>2. Optimal Parameter-Free
+    Second-order Acceleration with Inexact Hessians under Generalized Smoothness,
+    with Artem Agafonov, Aslan Ashabokov, Alexander D''yakonov, Alexander Gasnikov,
+    and Dmitry Kamzolov.<br/>3. UMA-DOS: Transfer Learning from Pretrained Atomistic
+    Models for Density of States Prediction, with Klea Ziu, Ayala V. Cohen, Yusei
+    Ito, Aidar Alimbayev, and Leeor Kronik.<br/>4. Tropical Reinforcement Learning,
+    with Arip Asadulaev, Aladin Djuhera, Karim Salta, Holger Boche, and Fakhri Karray.<br/>5.
+    Gradient Clipping Beyond Vector Norms: A Spectral Approach for Matrix-Valued Parameters,
+    with Alexander Yukhimchuk, Mladen Kolar, and Sayantan Choudhury.<br/>6. Carve
+    VFM: Carving Specialists out of Generalists, Automatic Task-Specific Compression
+    of Vision Foundation Models, with Lotfi Abdelkrim Mecharbat, Abdelrahman Elsayed,
+    Ibrahim Almakky, and Mohammad Yaqub.<br/>7. Expert-Reviewed Benchmark and Domain-Specialized
+    LLM for Subsurface Well-Log Interpretation, with Sambal Shikhar, Lee Ming Xiang,
+    Zhaksylyk Kabashev, Jean Lahoud, Sandesh Bharadwaj, Sunil Kumar Sahu, Onkar Pandit,
+    Rao Muhammad Anwer, Federico Castanedo, and Hisham Cholakkal.'
+  date: '2026-12-17'
+  title: Seven Papers Accepted at ICLR 2027
+- body: '<img src="/img/news/2026-12-10-our-team-at-neurips-2026.jpg" align="middle"
+    width="600"><br/> Our team took part in NeurIPS 2026! Across the three conference
+    sites, we presented 3 main-conference posters and 8 workshop papers. The photo
+    shows some of our team members at the conference in Sydney. Thank you to everyone
+    who came by to talk with us.<br/><br/>Main conference posters:<br/>1. Entropy-Gated
+    Latent Recursion (Paris, Poster Session 5, #P303)<br/>2. Convex Compositional
+    Reasoning Models (Atlanta, Poster Session 2, #A404)<br/>3. Where Does Warm-Up
+    Come From? Adaptive Scheduling for Norm-Constrained Optimizers (Sydney, Poster
+    Session 5, #S1620)<br/><br/>Workshop papers:<br/>Paris:<br/>1. Branched Optimal
+    Transport Amortization (Bridging Optimal Transport, Learning and Structured Data)<br/>Atlanta:<br/>2.
+    Learning to Teach: Reinforcement-Learned Curricula for LLM Post-Training (WiML)<br/>Sydney:<br/>3.
+    LionMuon: Alternating Spectral and Sign Descent for Efficient Training (OPT 2026)<br/>4.
+    NGN-Scion: Making Norm-Constrained LMO Optimizers Robust to the Learning Rate
+    (OPT 2026)<br/>5. Optimizers for Discrete Diffusion Models: A Controlled Benchmark
+    (Diffusion Language Models; Beyond Next Token Prediction)<br/>6. Perturb-and-Solve:
+    Efficient Learned-Operator Conditioning for Latent Diffusion Inverse Problems
+    (Beyond Next Token Prediction; AI for Stochastic Dynamics)<br/>7. LAMP-QDF: Local
+    Attention Map for Potential in Quantum Deep Field (AI for Drug Discovery; SIMBIOCHEM)<br/>8.
+    UMA-DOS: Transfer Learning from Pretrained Atomistic Models for Density of States
+    Prediction (AI4Mat; WiML)<br/><br/>I''m grateful to my students, postdocs, and
+    collaborators for all their work.'
+  date: '2026-12-10'
+  title: Our Team at NeurIPS 2026
 - body: "I\u2019m delighted to share that three of our papers have been accepted at\
     \ NeurIPS 2026: \u201CWhere Does Warm-Up Come From? Adaptive Scheduling for Norm-Constrained\
     \ Optimizers,\u201D with Artem Riabinin, Andrey Veprikov, Arman Bolatov, and Aleksandr\
