@@ -395,6 +395,45 @@
     Interpretation
   type: cpaper
   year: '2027'
+- abstract: 'Hybrid language models pair a few softmax-attention layers (reading a
+    full KV cache) with many linear-attention layers that keep a fixed-size recurrent
+    state and, in several architectures, a short causal convolution buffer (the conv
+    window). Prior cache-level interventions suggest that attention supports exact
+    retrieval while the recurrent state carries global properties such as output language.
+    We revisit this split by intervening on the KV cache, recurrent state, and conv
+    window separately, in (i) five controlled 1.3B research series with 0-8 of 24
+    softmax layers and (ii) open-weight 3:1 hybrids from the Qwen3.5/3.6/3.8 and Olmo-Hybrid
+    families (4B-35B). In the 1.3B series, we mask direct attention to the relevant
+    fact and measure how much patching the recurrent state from a donor context changes
+    the answer margin, net of a random control and normalized by the pure linear-attention
+    model. Across all five series, this effect falls below 0.5 after two softmax layers
+    and to 0.05-0.15 with eight. In the two series probed in detail, the answer stays
+    linearly decodable from the summed linear-attention outputs, but its effect on
+    the margin and logits shrinks roughly tenfold: the signal is weakened relative
+    to the residual stream, not erased. In 4B-35B open-weight hybrids, the interventions
+    show a consistent split: attention supports exact copying (facts and formatting),
+    while the recurrent components steer global behavior such as language and style.
+    Common ablations can mislead: zeroing both recurrent buffers degrades behaviors
+    that patches from real contexts preserve, and norm-matched random noise is a sensitivity
+    diagnostic, not a neutral baseline. In 8K-30K-token contexts, rebuilding the recurrent
+    state from only the final 5% of the prompt makes some models lose the instructed
+    output language.'
+  author_roles:
+  - name: Kirill Dubovikov
+    role: staff
+  authors: "Kirill Dubovikov<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, <strong>Martin Tak\xE1\
+    \u010D</strong>, Salem Lahlou"
+  journal: arXiv
+  keywords: []
+  link: https://arxiv.org/abs/2612.28608
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2612.28608v1
+  tags: []
+  title: How Hybrid Language Models Use Attention and Recurrent State for In-Context
+    Memory
+  type: tpaper
+  year: '2026'
 - abstract: We determine the worst-case behavior of the heavy-ball method on smooth
     strongly convex functions, first for Polyak's quadratic-optimal parameters and
     then for arbitrary constant parameters. For Polyak's tuning, the exact dimension-uniform
