@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Ice Shift · Martin Takáč</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="opening.css"></head>
+<body>
+<header><div class="wrap bar"><div class="logo"><svg width="34" height="36" viewBox="-18 -18 36 36" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path id="ray" d="M0 0V-17M-5-12L0-8L5-12M0-5L4.33-2.5"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(120)"/><use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(240)"/><use href="#ray" transform="rotate(300)"/></svg>ICE<span>SHIFT</span></div><div class="by">Martin Takáč &nbsp; / &nbsp; Energy systems</div>
+<button id="back3" hidden>3D city</button><button id="research">Research &amp; model</button><button id="simReplay" class="outline">▷ Guide</button><button class="outline" id="tour">▷ &nbsp; Auto compare</button><button id="watch">▶ &nbsp; Watch film · 1:28</button></div></header>
+<main class="wrap"><aside class="guidePanel" id="simGuide" hidden>
+<div><small id="simStep"></small><div id="simWords" aria-live="polite"></div></div>
+<div class="guideButtons"><button id="simMute">Voice on</button><button id="simNext">Next →</button><button class="outline" id="simSkip">Skip Guide</button></div>
+</aside>
+<section class="hero">
+<div class="intro">
+<div class="eyebrow"><i></i> ABU DHABI &nbsp; / &nbsp; SIMULATED SUMMER DAY</div>
+<h1>Freeze sunshine.<br><em>Cool the city.</em></h1>
+<p id="story">Use midday electricity to make ice. Melt it after sunset to keep buildings cool as solar power fades.</p>
+<div class="row"><select id="site" aria-label="Facility"><option value="0">District cooling</option><option value="1">AI data center</option><option value="2">Mixed district</option></select><button class="outline" id="settings">☷ &nbsp; Settings</button></div>
+<div class="segments" id="seg"><button data-p="off">No storage</button><button data-p="night">Night ice</button><button data-p="balanced">Optimized</button></div>
+<div class="subrow"><span id="summary"></span><button id="compare">Compare all ↗</button></div>
+</div>
+<div class="world"><canvas id="city" width="900" height="510" aria-label="Animated isometric model of district cooling, solar panels and ice storage"></canvas>
+<button id="scenePlay" aria-label="Play simulation"></button><div id="weather"></div><div id="phase"></div></div>
+</section>
+<div class="invite"><div><strong>Can you cut the evening peak?</strong> <span>Pick when to freeze and melt, then compare your plan with the optimizer.</span></div><button id="challenge">Try the challenge &nbsp; →</button></div>
+<section id="metrics"></section>
+<section class="chartPanel">
+<div class="chartHead"><h2>Electricity demand <small>MW</small></h2><div class="legend"><b></b><span id="legend"></span><b class="dash"></b><span class="baseline">No storage</span><b class="gold"></b>Solar supply</div><select id="view" aria-label="Demand view"><option value="grid">Grid after solar</option><option value="site">Site demand</option></select></div>
+<div class="plot"><canvas id="chart" width="1200" height="160"></canvas><input id="scrub" type="range" min="0" max="23.99" step="0.01" value="13.5" aria-label="Time of day"></div>
+<div class="player"><button id="play" aria-label="Play day">▶</button><strong id="clock">13:30</strong><button id="speed">1×</button><span id="live"></span><button id="manual">Edit schedule ↗</button></div>
+</section>
+<footer><span>Illustrative assumptions · All scenarios deliver the same cooling.</span><a href="https://patents.google.com/patent/US12785393B2/en" target="_blank" rel="noopener">US 12,785,393 B2 ↗</a></footer>
+</main>
+<section id="opening" hidden aria-label="Explore the cooling district">
+<canvas id="globe" aria-label="Three-dimensional waterfront district. Drag to orbit and scroll to zoom"></canvas>
+<div id="pins"></div>
+<div class="skybar"><div class="brand3"><svg width="34" height="36" viewBox="-18 -18 36 36" fill="none" stroke="currentColor" stroke-width="1.8"><use href="#ray"/><use href="#ray" transform="rotate(60)"/><use href="#ray" transform="rotate(120)"/><use href="#ray" transform="rotate(180)"/><use href="#ray" transform="rotate(240)"/><use href="#ray" transform="rotate(300)"/></svg>ICE<span>SHIFT</span></div><button id="film3">▷ &nbsp; Watch film</button><button class="edge3" id="enter3">Open simulator ↗</button></div>
+<div id="copy3">
+<div class="over3" id="kicker3"></div>
+<h1 id="name3"></h1><p id="desc3"></p>
+<div id="reading3"></div>
+<div class="voicebar"><button id="replay3">▷ Listen</button><button id="mute3">Voice on</button><small>AI narration</small></div>
+<div class="actions3"><button id="next3"></button><button id="auto3">Fly through</button></div>
+</div>
+<div id="orbit3"><button aria-label="Zoom in" id="plus3">+</button><button aria-label="Zoom out" id="minus3">−</button><button aria-label="Reset view" id="home3">⌂</button></div>
+<div id="dock3"><nav id="stops3" aria-label="City landmarks"></nav>
+<div id="time3"><button id="play3" aria-label="Play through the day">▶</button><b id="clock3"></b><input id="hour3" aria-label="Simulated hour" type="range" min="0" max="23.99" value="17.5" step=".01"><span id="status3"></span></div>
+</div>
+</section>
+<dialog id="modal"><div class="bar"><h2 id="title"></h2><button id="close" aria-label="Close">×</button></div><div id="content"></div></dialog>
+<dialog id="cinema">
+<div class="filmbar"><strong>ICE SHIFT &nbsp; / &nbsp; The film</strong><small>AI-generated narration</small><button id="exitFilm" aria-label="Close film">✕</button></div>
+<video id="movie" preload="none" playsinline controls src="IceShift.mp4"><track kind="captions" label="English" srclang="en" src="story.vtt"></video>
+<div class="filmbar"><button id="backLab">Explore simulation</button><button id="tryNow" class="primary">Try the challenge →</button></div>
+</dialog>
+<dialog id="lab">
+<div class="filmbar"><span class="eyebrow">ABU DHABI &nbsp; / &nbsp; DISTRICT CHALLENGE</span><button id="taskReplay">▷ Guide</button><button id="exitLab" aria-label="Close challenge">✕</button></div>
+<h2>Keep the grid below 75 MW.</h2>
+<p>Deliver the same cooling, save AED 15,000 and cut emissions. Drag the two start times to change the shape of the day.</p>
+<aside class="guidePanel" id="taskGuide" hidden>
+<div><small id="taskStep"></small><div id="taskWords" aria-live="polite"></div></div>
+<div class="guideButtons"><button id="taskMute">Voice on</button><button id="taskNext">Next →</button><button class="outline" id="taskSkip">Skip Guide</button></div>
+</aside><div id="score"></div>
+<svg id="trial" viewBox="0 0 780 233" role="img" aria-label="Your grid schedule in cyan, compared with the dashed baseline and the 75 megawatt limit"></svg>
+<div class="legend"><b></b>Your grid demand<b class="dash"></b>No storage<b class="gold"></b>75 MW limit</div>
+<div class="sliders"><label>Freeze from <output id="fwhen"></output><input type="range" id="freeze" min="0" max="15" step="1" value="0"></label><label>Melt from <output id="mwhen"></output><input type="range" id="melt" min="16" max="23" step="1" value="20"></label></div>
+<div id="coach" aria-live="polite"></div>
+<div class="filmbar"><small>Fixed summer scenario · 300 MWh thermal</small><button id="reveal" class="outline">Compare optimizer</button><button id="apply" class="primary">Run my day →</button></div>
+</dialog>
+<audio id="voicePlayer" preload="none"></audio><span hidden id="audio0" data-clip="guide/0.mp3"></span><span hidden id="audio1" data-clip="guide/1.mp3"></span><span hidden id="audio2" data-clip="guide/2.mp3"></span><span hidden id="audio3" data-clip="guide/3.mp3"></span><span hidden id="audio4" data-clip="guide/4.mp3"></span><span hidden id="audio5" data-clip="guide/5.mp3"></span><span hidden id="audio6" data-clip="guide/6.mp3"></span><span hidden id="audio7" data-clip="guide/7.mp3"></span><span hidden id="audio8" data-clip="guide/8.mp3"></span><span hidden id="audio9" data-clip="guide/9.mp3"></span><span hidden id="audio10" data-clip="guide/10.mp3"></span><span hidden id="audio11" data-clip="guide/11.mp3"></span><div hidden id="guideText">[
+  "It's a hot evening in Abu Dhabi. The sun is going down, but the city still needs cooling. How can we use the sunshine we had at noon? Follow me, starting at the solar farm.",
+  "Look at these panels. Around noon, they're feeding thirty-eight megawatts into our simulated grid. By evening, that power disappears. So, while the sun is high, let's use some of it to make ice.",
+  "See those spinning fans? This is the chiller plant. It takes heat out of the water that cools our buildings. When solar power is plentiful, we run the chillers a little harder, freezing water for later.",
+  "Look through the tank wall. Those coils carry fluid that brings heat back to the ice. As the ice melts, it absorbs that heat. Slide the clock from three in the afternoon to ten at night, and watch the reserve disappear.",
+  "Imagine coming home to one of these apartments on a summer evening. Thousands of people want cooling at the same time. Chilled water from the district network keeps the rooms comfortable, while melting ice takes some of the strain off the grid.",
+  "Look inside the server hall. In this example, the computers draw a steady hundred megawatts, and all that heat has to go somewhere. Stored ice helps cool the racks through the evening peak, without pausing a single training run.",
+  "You're running the cooling plant for one summer day. Your goal is to keep everyone cool while bringing down the electricity bill, emissions, and peak demand.",
+  "Start with No Storage. Then try Night Ice, and finally, Optimized. Watch the three numbers change. Does the cheapest plan also have the lowest emissions?",
+  "Press play to follow the day, or drag across the chart to explore one hour. When you're ready to choose your own schedule, try the challenge.",
+  "You're in charge of the district. Keep demand below seventy-five megawatts, save at least fifteen thousand dirhams, and cut emissions. You'll need all three on the same day.",
+  "Use the first slider to choose when to start freezing water. Use the second to decide when to melt the ice. Keep the blue line below the gold limit.",
+  "Look for three green check marks. Compare your plan with the optimizer, or select Run My Day to watch your schedule unfold."
+]</div>
+<script src="model.js"></script><script src="scene.js"></script><script src="app.js"></script><script src="guide.js"></script><script src="story.js"></script><script src="three.min.js"></script><script src="district.js"></script><script src="explore.js"></script></body></html>

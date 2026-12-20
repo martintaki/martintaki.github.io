@@ -3,3 +3,6 @@ _site
 .jekyll-cache
 .jekyll-metadata
 vendor
+
+# Local link to the Ice Shift working folder (the published copy lives in iceshift/)
+/IceBattery

@@ -1,0 +1,83 @@
+WEBVTT
+
+00:00:00.400 --> 00:00:03.354
+Seven in the evening, in Abu Dhabi. The sun has
+
+00:00:03.354 --> 00:00:06.309
+set. The buildings are still hot. What if we could
+
+00:00:06.309 --> 00:00:08.968
+cool them with the sunshine we had at noon?
+
+00:00:10.025 --> 00:00:13.289
+Let's rewind. In the middle of the day, solar power
+
+00:00:13.289 --> 00:00:16.553
+is plentiful. We use some of that electricity to run
+
+00:00:16.553 --> 00:00:18.185
+a chiller and freeze water.
+
+00:00:19.275 --> 00:00:22.565
+By late afternoon, our tank holds three hundred megawatt hours
+
+00:00:22.565 --> 00:00:25.856
+of cooling. Now, as the sun goes down, the ice
+
+00:00:25.856 --> 00:00:29.146
+melts, taking heat out of the water circulating through the
+
+00:00:29.146 --> 00:00:29.475
+district.
+
+00:00:30.525 --> 00:00:34.644
+Watch the two lines. They show the very same day.
+
+00:00:34.644 --> 00:00:38.762
+With ice, demand rises around noon. But look at the
+
+00:00:38.762 --> 00:00:42.881
+evening peak. Across this simulated grid, it falls by fourteen
+
+00:00:42.881 --> 00:00:43.293
+percent.
+
+00:00:44.358 --> 00:00:47.691
+Here's the surprise. Making ice at night cuts the bill,
+
+00:00:47.691 --> 00:00:51.023
+yet emissions go up. Choosing when to freeze matters just
+
+00:00:51.023 --> 00:00:53.022
+as much as having the tank.
+
+00:00:54.108 --> 00:00:58.335
+In this example, the optimizer weighs price, emissions, and grid
+
+00:00:58.335 --> 00:01:02.563
+demand. We use slightly more electricity, but save nearly eighteen
+
+00:01:02.563 --> 00:01:06.790
+thousand dirhams in one day, and avoid seventeen tonnes of
+
+00:01:06.790 --> 00:01:07.212
+emissions.
+
+00:01:08.275 --> 00:01:11.891
+Now imagine an A I data center. A hundred megawatts
+
+00:01:11.891 --> 00:01:15.507
+of computing, running around the clock. We can shift part
+
+00:01:15.507 --> 00:01:19.123
+of the cooling load without pausing a single training run.
+
+00:01:20.192 --> 00:01:23.506
+How much could your district shift? Change the tariff. Bring
+
+00:01:23.506 --> 00:01:26.820
+in a dust storm. Or try to beat the optimizer
+
+00:01:26.820 --> 00:01:27.152
+yourself.
+
