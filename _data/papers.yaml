@@ -1,3 +1,64 @@
+- abstract: 'Petroleum-engineering search exposes a supervision gap for strong general
+    retrievers: relevant evidence exists in public web text, but domain relevance
+    labels are scarce. To address this gap, we propose PETRA, a large-scale Petroleum
+    Engineering Text for Retrieval Adaptation dataset and pipeline that converts noisy
+    public web data into a curated domain corpus and synthetic supervision for dense
+    retrieval and reranking. PETRA contains 1.36M curated chunks, approximately 2B
+    token equivalents, $\approx$859k, embedding training rows from $\approx$224k anchors,
+    and roughly 400k teacher-scored reranker candidate rows. Its construction combines
+    high-recall energy-domain curation, an energy-domain classifier with 98.4% test
+    accuracy, chunk-grounded query generation, LLM-written hard negatives, and retrieval-mined
+    candidate lists. PETRA improves first-stage in-domain Normalized Discounted Cumulative
+    Gain (nDCG) from 0.703 to 0.763 through score fusion. Reranker adaptation improves
+    the public Earth Science benchmark by 44% relative and a six-task reasoning-intensive
+    panel by 23%. Failed training recipes show that high train-holdout accuracy on
+    synthetic labels does not predict retrieval gains; retrieval-mined data helps
+    only after being repackaged as teacher-scored candidate lists sampled from the
+    inference-time candidate distribution.'
+  author_roles:
+  - name: Kirill Dubovikov
+    role: staff
+  - name: Omar El Mansouri
+    role: staff
+  - name: Hachem Madmoun
+    role: staff
+  - name: Yanda Li
+    role: staff
+  - name: Aya El Mir
+    role: staff
+  authors: "Kirill Dubovikov<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, Omar El Mansouri<sup\
+    \ class=\"author-role\" title=\"Postdoctoral researcher, research scientist, or\
+    \ engineer in my group\">\u2021</sup>, Hachem Madmoun<sup class=\"author-role\"\
+    \ title=\"Postdoctoral researcher, research scientist, or engineer in my group\"\
+    >\u2021</sup>, Yanda Li<sup class=\"author-role\" title=\"Postdoctoral researcher,\
+    \ research scientist, or engineer in my group\">\u2021</sup>, Sandeep Kumar, Aya\
+    \ El Mir<sup class=\"author-role\" title=\"Postdoctoral researcher, research scientist,\
+    \ or engineer in my group\">\u2021</sup>, Supriyo Ghosh, Writabrata Bhattacharya,\
+    \ Adrian Garcia-Garcia, Onkar Pandit, Sunil Kumar Sahu, Federico Castanedo, Larry\
+    \ Murray, <strong>Martin Tak\xE1\u010D</strong>, Salem Lahlou"
+  journal: EACL 2027 Industry Track
+  keywords:
+  - candidate
+  - petra
+  - adaptation
+  - domain
+  - public
+  - retrieval
+  - text
+  - accuracy
+  - approx
+  - arxiv
+  link: https://arxiv.org/abs/2606.24346
+  ltype: arXiv
+  pdf: https://arxiv.org/pdf/2606.24346v1
+  tags:
+  - LLM
+  - Computer Vision
+  - Energy Systems
+  title: 'PETRA: Transforming Web Text for Petroleum-Engineering Domain Adaptation'
+  type: cpaper
+  year: '2027'
 - abstract: 'Multi-Agent Debate (MAD) is a widely used approach to improving the reasoning
     of large language models (LLMs), but it can fail when agents make correlated errors
     and converge on the same wrong answer. Under symmetric, linear belief aggregation,
@@ -379,67 +440,6 @@
   - Optimization
   - Reinforcement Learning
   title: Two Answers on Heavy-Ball Dynamics
-  type: tpaper
-  year: '2026'
-- abstract: 'Petroleum-engineering search exposes a supervision gap for strong general
-    retrievers: relevant evidence exists in public web text, but domain relevance
-    labels are scarce. To address this gap, we propose PETRA, a large-scale Petroleum
-    Engineering Text for Retrieval Adaptation dataset and pipeline that converts noisy
-    public web data into a curated domain corpus and synthetic supervision for dense
-    retrieval and reranking. PETRA contains 1.36M curated chunks, approximately 2B
-    token equivalents, $\approx$859k, embedding training rows from $\approx$224k anchors,
-    and roughly 400k teacher-scored reranker candidate rows. Its construction combines
-    high-recall energy-domain curation, an energy-domain classifier with 98.4% test
-    accuracy, chunk-grounded query generation, LLM-written hard negatives, and retrieval-mined
-    candidate lists. PETRA improves first-stage in-domain Normalized Discounted Cumulative
-    Gain (nDCG) from 0.703 to 0.763 through score fusion. Reranker adaptation improves
-    the public Earth Science benchmark by 44% relative and a six-task reasoning-intensive
-    panel by 23%. Failed training recipes show that high train-holdout accuracy on
-    synthetic labels does not predict retrieval gains; retrieval-mined data helps
-    only after being repackaged as teacher-scored candidate lists sampled from the
-    inference-time candidate distribution.'
-  author_roles:
-  - name: Kirill Dubovikov
-    role: staff
-  - name: Omar El Mansouri
-    role: staff
-  - name: Hachem Madmoun
-    role: staff
-  - name: Yanda Li
-    role: staff
-  - name: Aya El Mir
-    role: staff
-  authors: "Kirill Dubovikov<sup class=\"author-role\" title=\"Postdoctoral researcher,\
-    \ research scientist, or engineer in my group\">\u2021</sup>, Omar El Mansouri<sup\
-    \ class=\"author-role\" title=\"Postdoctoral researcher, research scientist, or\
-    \ engineer in my group\">\u2021</sup>, Hachem Madmoun<sup class=\"author-role\"\
-    \ title=\"Postdoctoral researcher, research scientist, or engineer in my group\"\
-    >\u2021</sup>, Yanda Li<sup class=\"author-role\" title=\"Postdoctoral researcher,\
-    \ research scientist, or engineer in my group\">\u2021</sup>, Sandeep Kumar, Aya\
-    \ El Mir<sup class=\"author-role\" title=\"Postdoctoral researcher, research scientist,\
-    \ or engineer in my group\">\u2021</sup>, Supriyo Ghosh, Writabrata Bhattacharya,\
-    \ Adrian Garcia-Garcia, Onkar Pandit, Sunil Kumar Sahu, Federico Castanedo, Larry\
-    \ Murray, <strong>Martin Tak\xE1\u010D</strong>, Salem Lahlou"
-  journal: arXiv
-  keywords:
-  - candidate
-  - petra
-  - adaptation
-  - domain
-  - public
-  - retrieval
-  - text
-  - accuracy
-  - approx
-  - arxiv
-  link: https://arxiv.org/abs/2606.24346
-  ltype: arXiv
-  pdf: https://arxiv.org/pdf/2606.24346v1
-  tags:
-  - LLM
-  - Computer Vision
-  - Energy Systems
-  title: 'PETRA: Transforming Web Text for Petroleum-Engineering Domain Adaptation'
   type: tpaper
   year: '2026'
 - abstract: "Second-order methods for smooth monotone variational inequalities reach\

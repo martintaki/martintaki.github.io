@@ -1,3 +1,15 @@
+- body: "I am delighted to share that our paper \u201CPETRA: Transforming Web Text\
+    \ for Petroleum-Engineering Domain Adaptation\u201D has been accepted to the EACL\
+    \ 2027 Industry Track, which will take place in Athens. This is joint work with\
+    \ Kirill Dubovikov, Omar El Mansouri, Hachem Madmoun, Yanda Li, Sandeep Kumar,\
+    \ Aya El Mir, Supriyo Ghosh, Writabrata Bhattacharya, Adrian Garcia-Garcia, Onkar\
+    \ Pandit, Sunil Kumar Sahu, Federico Castanedo, Larry Murray, and Salem Lahlou.<br/><br/>PETRA\
+    \ is a large-scale dataset and pipeline that converts noisy public web text into\
+    \ a curated petroleum-engineering corpus and synthetic supervision for dense retrieval\
+    \ and reranking. I am grateful to all my co-authors for their outstanding work.\
+    \ --- <a href=\"https://arxiv.org/abs/2606.24346\">arXiv preprint</a>."
+  date: '2026-12-20'
+  title: PETRA Accepted at the EACL 2027 Industry Track
 - body: 'I am delighted to share that seven of our papers have been accepted to ICLR
     2027. I am grateful to my students, postdocs, and collaborators for their outstanding
     work on these projects.<br/><br/>Accepted papers:<br/>1. Breaking the Martingale
