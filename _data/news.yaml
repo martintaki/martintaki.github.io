@@ -1,3 +1,20 @@
+- body: '<img src="/img/news/2026-12-20-ice-shift-an-interactive-demo-of-ice-storage-for-cooling.jpg"
+    align="middle" width="600"><br/> I built a small side project called Ice Shift:
+    an interactive simulation of a summer day in Abu Dhabi that shows how ice storage
+    can move cooling demand to the hours when solar power is plentiful. The idea is
+    simple. Use midday electricity to freeze water, then melt the ice after sunset
+    to keep buildings cool while solar output fades.<br/><br/>You can fly through
+    a 3D cooling district, watch a 90-second narrated film, compare no storage, night-time
+    ice making and an optimized schedule, and try to beat the optimizer with your
+    own plan. The same idea is applied to an AI data center, where part of the cooling
+    load can be shifted without pausing any computation.<br/><br/>The numbers in the
+    demo are illustrative. The control idea behind it, forecast-driven operation of
+    chillers and thermal storage, is described in our U.S. patent 12,785,393 B2 with
+    Mohannad Takrouri and Nicolas Avila. --- <a href="/iceshift/">Try Ice Shift</a>.
+    --- <a href="https://patents.google.com/patent/US12785393B2/en">U.S. patent 12,785,393
+    B2</a>.'
+  date: '2026-12-20'
+  title: 'Ice Shift: An Interactive Demo of Ice Storage for Cooling'
 - body: "I am delighted to share that our paper \u201CPETRA: Transforming Web Text\
     \ for Petroleum-Engineering Domain Adaptation\u201D has been accepted to the EACL\
     \ 2027 Industry Track, which will take place in Athens. This is joint work with\
