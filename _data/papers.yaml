@@ -395,6 +395,47 @@
     Interpretation
   type: cpaper
   year: '2027'
+- abstract: A method of determining a management strategy and implementing core actions
+    for a cooling system includes obtaining data stream data, including at least one
+    of a weather data stream, a power grid data stream, a social network data stream,
+    a satellite data stream, and a climate model data stream; obtaining historical
+    data including at least one of historical weather data, historical power grid
+    data, historical social network data, historical satellite data, and historical
+    climate model data; determining features from the data stream data and the historical
+    data to generate collected feature data; determining patterns from the collected
+    feature data to generate pattern data; generating policy data including candidate
+    setpoints; determining a set of actions based on the policy data; and transmitting
+    the set of actions and the candidate setpoints.
+  author_roles:
+  - name: Mohannad Takrouri
+    role: student
+  - name: Nicolas Avila
+    role: student
+  authors: "<strong>Martin Tak\xE1\u010D</strong>, Mohannad Takrouri<sup class=\"\
+    author-role\" title=\"Supervised student or research mentee\">\u2020</sup>, Nicolas\
+    \ Avila<sup class=\"author-role\" title=\"Supervised student or research mentee\"\
+    >\u2020</sup>"
+  journal: US 12,785,393 B2 (granted November 3, 2026)
+  keywords:
+  - grid load balancing
+  - renewable energy utilization
+  - climate control applications
+  - smart grid energy management
+  - renewable energy integration
+  - grid demand balancing
+  - building climate control
+  - energy load management
+  link: https://patents.google.com/patent/US12785393B2/en
+  tags:
+  - Energy Systems
+  - Optimization
+  - Renewable Energy
+  - Smart Grid
+  - Control Systems
+  title: Method for Grid Load Balancing and Enhanced Renewable Energy Use in Climate
+    Control Applications
+  type: patent
+  year: '2026'
 - abstract: 'Hybrid language models pair a few softmax-attention layers (reading a
     full KV cache) with many linear-attention layers that keep a fixed-size recurrent
     state and, in several architectures, a short causal convolution buffer (the conv
@@ -4264,38 +4305,6 @@
   - Recommender Systems
   title: AI Driven Conversational Shopping Assistant for Seamless and Personalized
     E-Commerce Experiences
-  type: patent
-  year: '2025'
-- abstract: 'Filing date: April 15, 2025. Assignee (Owner): MBZUAI.'
-  author_roles:
-  - name: Mohannad Takrouri
-    role: student
-  - name: Nicolas Avila
-    role: student
-  authors: "<strong>Martin Tak\xE1\u010D</strong>, Mohannad Takrouri<sup class=\"\
-    author-role\" title=\"Supervised student or research mentee\">\u2020</sup>, Nicolas\
-    \ Avila<sup class=\"author-role\" title=\"Supervised student or research mentee\"\
-    >\u2020</sup>"
-  journal: Submitted - USPTO Application 19179677 (Filed April 15, 2025, MBZUAI Ref.
-    2024-005)
-  keywords:
-  - grid load balancing
-  - renewable energy utilization
-  - climate control applications
-  - smart grid energy management
-  - renewable energy integration
-  - grid demand balancing
-  - building climate control
-  - energy load management
-  ltype: Submitted
-  tags:
-  - Energy Systems
-  - Optimization
-  - Renewable Energy
-  - Smart Grid
-  - Control Systems
-  title: Method for Grid Load Balancing and Enhanced Renewable Energy Use in Climate
-    Control Applications
   type: patent
   year: '2025'
 - abstract: "Quasi-Newton methods are widely used for solving convex optimization\
